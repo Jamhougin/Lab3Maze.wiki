@@ -4,6 +4,10 @@ The Maze is a zero player "game" created as a College Lab exercise.
 
 The Maze is entirely console based.
 
+The Brief required the use of '1' for a wall and '0' for the ground.
+This has been changed to EASCII char 219 (a white block) for wall and space for ground
+in order to aid visibility.
+
 To begin the user decides if the plants that are generated in the maze can grow. 
 This is done by entering 'y' for yes, any other char for no.
 If plants are set to grow they have a 10% chance per vacant adjacent position of spawning 
