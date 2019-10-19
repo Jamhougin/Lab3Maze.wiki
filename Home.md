@@ -18,4 +18,4 @@ If the user enters an 'x' the game ends.
 
 If all the plant are gone the game ends.
 
-![All Plants are gone]((https://user-images.githubusercontent.com/49365074/67145307-5b1aef80-f278-11e9-9872-54f0e8d625db.png))
+![All Plants are gone](https://github.com/Jamhougin/Lab3Maze/blob/master/rreeXLSTBn.png)
