@@ -14,8 +14,8 @@ new plant if they could not see a walker that turn.
 The user iterates through the "turns" of the game by entering and char in the console.
 If the user enters an 'x' the game ends.
 
-![Maze view](![image](https://user-images.githubusercontent.com/49365074/67145266-e8aa0f80-f277-11e9-8eee-bfba05424232.png))
+![Maze view](https://github.com/Jamhougin/Lab3Maze/blob/master/MSsC6OD50n.png)
 
 If all the plant are gone the game ends.
 
-![All Plants are gone]([image](https://user-images.githubusercontent.com/49365074/67145307-5b1aef80-f278-11e9-9872-54f0e8d625db.png))
+![All Plants are gone]((https://user-images.githubusercontent.com/49365074/67145307-5b1aef80-f278-11e9-9872-54f0e8d625db.png))
