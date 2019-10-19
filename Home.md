@@ -16,6 +16,6 @@ If the user enters an 'x' the game ends.
 
 ![Maze view](https://github.com/Jamhougin/Lab3Maze/blob/master/MSsC6OD50n.png)
 
-If all the plant are gone the game ends.
+If all the plants are gone the game ends.
 
 ![All Plants are gone](https://github.com/Jamhougin/Lab3Maze/blob/master/rreeXLSTBn.png)
